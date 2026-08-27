@@ -1,10 +1,17 @@
-## 🏆 Achievements
+🏆 Certificates 
+___________________________________________
 
-🥉 **Bronze Medal — Innoverse Expo 2026**
+A collection of my achievements and certificates.
 
-Awarded for our AI-powered Manga/Manhwa Translation System.
+🥉INOVERS2026__ BRONZE MEDAL 
+___________________________________________
 
-**Team Achievement**
-- 🥉 Bronze Medal
-- 🤖 AI / Computer Vision / NLP
-- 🌍 International Competition
+Project: Artificial intelligence Awarded:Bronze Medal Event:INOVERS2026 
+Category: Calleng Issue Data: August 24,2026 Country:Iran Verification code: 893343 status:✅️ Valid 
+
+🔗 Certificate verification 
+
+____________________________
+
+📌Received Bronze Medal for an artificial 
+intelligence challenge at INOVERS2026 USA
