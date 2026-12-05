@@ -17,3 +17,13 @@ ____________________________
 
 📌Received Bronze Medal for an artificial 
 intelligence challenge at INOVERS2026 USA
+
+
+
+___________________________________________________________________________________________________________
+
+Some other projects: 
+
+Manga / Manhwa Translator   (Not yet released as a finished product.)
+
+Vehicle License Plate Recognition
