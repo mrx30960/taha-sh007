@@ -26,4 +26,3 @@ Some other projects:
 
 Manga / Manhwa Translator   (Not yet released as a finished product.)
 
-Vehicle License Plate Recognition
